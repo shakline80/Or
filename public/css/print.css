@@ -1,0 +1,84 @@
+/* ============================================================
+   Origin Driving School — Print Styles
+   Optimized for A4, white background, minimal ink.
+   ============================================================ */
+
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+* {
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html, body {
+  background: #ffffff !important;
+  color: #000000 !important;
+  font-size: 12pt;
+  line-height: 1.35;
+}
+
+/* Hide nav, footers, buttons, and non-essential UI when printing */
+.ods-header,
+.ods-footer,
+nav,
+.btn,
+.btn-group,
+.alert,
+.pagination,
+form[action],
+[role="group"],
+[aria-label="Instructor navigation"],
+[aria-label="Staff navigation"],
+.no-print {
+  display: none !important;
+}
+
+/* Tables print-friendly */
+table {
+  width: 100%;
+  border-collapse: collapse !important;
+}
+table th,
+table td {
+  border: 1px solid #999 !important;
+  padding: 6px 8px !important;
+  background: #fff !important;
+  color: #000 !important;
+}
+table thead th {
+  font-weight: 700;
+}
+
+/* Card content becomes simple blocks */
+.card,
+.card-body,
+.card-header,
+.card-footer {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: #fff !important;
+  padding: 0 !important;
+}
+
+/* Links show URLs */
+a[href]:after {
+  content: " (" attr(href) ")";
+  font-size: 10pt;
+  color: #555;
+}
+
+/* Avoid page breaks inside critical blocks */
+h1, h2, h3, h4, h5, h6, tr, img, p, .table, .card {
+  page-break-inside: avoid;
+}
+
+/* Headings spacing for print */
+h1 { font-size: 20pt; margin: 0 0 10pt; }
+h2 { font-size: 16pt; margin: 14pt 0 8pt; }
+h3 { font-size: 14pt; margin: 12pt 0 6pt; }
+
+/* Compact utility */
+.print-compact td, .print-compact th { padding: 4px 6px !important; }

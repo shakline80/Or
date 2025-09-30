@@ -1,0 +1,11 @@
+# Origin Driving School — Application Access Log
+# ------------------------------------------------
+# Use for lightweight request/event logging from PHP, e.g.:
+#   $line = sprintf("[%s] %s %s %s\n", date('c'), $_SERVER['REMOTE_ADDR'] ?? '-', $_SERVER['REQUEST_METHOD'] ?? '-', $_SERVER['REQUEST_URI'] ?? '-');
+#   error_log($line, 3, __DIR__ . '/access.log');
+#
+# Recommended permissions on Linux:
+#   chown www-data:www-data access.log
+#   chmod 664 access.log
+#
+# New entries will be appended below this line.

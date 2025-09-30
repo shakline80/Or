@@ -1,0 +1,10 @@
+# Origin Driving School — Application Error Log
+# ------------------------------------------------
+# This file is intentionally plain text. Your PHP app can write to it via:
+#   error_log("[{date('c')}] ERROR: message", 3, __DIR__ . '/error.log');
+#
+# Recommended permissions on Linux:
+#   chown www-data:www-data error.log
+#   chmod 664 error.log
+#
+# New entries will be appended below this line.

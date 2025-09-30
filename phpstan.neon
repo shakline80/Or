@@ -1,0 +1,26 @@
+parameters:
+  phpVersion: 80200
+  level: 6
+
+  paths:
+    - classes
+    - includes
+    - pages
+    - ajax
+    - tests
+
+  excludePaths:
+    analyse:
+      - vendor
+      - public
+      - logs
+      - uploads
+
+  checkGenericClassInNonGenericObjectType: false
+  checkMissingVarTagTypehint: false
+  checkUninitializedProperties: true
+  reportUnmatchedIgnoredErrors: true
+
+  # If your helpers define global functions, you can bootstrap them here
+  bootstrapFiles:
+    - tests/bootstrap.php

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php"
+         colors="true"
+         beStrictAboutTestsThatDoNotTestAnything="false"
+         beStrictAboutOutputDuringTests="true"
+         failOnWarning="false"
+         failOnRisky="false"
+         stopOnFailure="false">
+  <testsuites>
+    <testsuite name="Origin Driving School">
+      <directory>tests</directory>
+    </testsuite>
+  </testsuites>
+  <php>
+    <!-- Use SQLite in-memory for tests (your Database::pdo() supports this when ODS_ENV=testing) -->
+    <env name="ODS_ENV" value="testing"/>
+  </php>
+</phpunit>

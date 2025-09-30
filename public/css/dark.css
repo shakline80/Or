@@ -1,0 +1,99 @@
+/* ============================================================
+   Origin Driving School — Dark Theme
+   Applies when <html data-theme="dark"> is present.
+   Works with variables defined in public/css/style.css
+   ============================================================ */
+
+   html[data-theme="dark"] {
+    --ods-primary: #4da3ff;
+    --ods-primary-600: #368dff;
+    --ods-accent: #2bd4bd;
+  
+    --ods-bg: #0b1220;          /* page background */
+    --ods-surface: #121a2a;     /* cards, nav, footers */
+    --ods-border: #22304b;      /* soft borders */
+    --ods-muted: #9aa6bf;
+    --ods-danger: #ff6b7a;
+    --ods-warning: #ffd36a;
+    --ods-success: #34d399;
+  
+    --ods-shadow: 0 2px 8px rgba(0,0,0,.35);
+  }
+  
+  /* Base colors in dark */
+  html[data-theme="dark"] body {
+    background: var(--ods-bg);
+    color: #e5ecff;
+  }
+  
+  /* Header & footer */
+  html[data-theme="dark"] .ods-header,
+  html[data-theme="dark"] .ods-footer {
+    background: var(--ods-surface);
+    border-color: var(--ods-border);
+  }
+  
+  /* Cards */
+  html[data-theme="dark"] .card {
+    background: var(--ods-surface);
+    border-color: var(--ods-border) !important;
+    box-shadow: var(--ods-shadow);
+  }
+  
+  /* Tables */
+  html[data-theme="dark"] .table thead th {
+    background: #1a2438;
+    color: #c9d4ee;
+  }
+  html[data-theme="dark"] .table td,
+  html[data-theme="dark"] .table th {
+    border-color: var(--ods-border);
+    color: #dde6ff;
+  }
+  html[data-theme="dark"] .table tbody tr:hover {
+    background: #141d31;
+  }
+  
+  /* Forms */
+  html[data-theme="dark"] .form-control,
+  html[data-theme="dark"] .form-select {
+    color: #e5ecff;
+    background-color: #0f172a;
+    border-color: #2a3a5d;
+  }
+  html[data-theme="dark"] .form-control::placeholder {
+    color: #6e7fa8;
+  }
+  html[data-theme="dark"] .form-control:focus,
+  html[data-theme="dark"] .form-select:focus {
+    border-color: var(--ods-primary);
+    box-shadow: 0 0 0 .25rem rgba(77,163,255,.2);
+  }
+  
+  /* Buttons */
+  html[data-theme="dark"] .btn-outline-secondary {
+    border-color: #334972;
+    color: #d7e2ff;
+  }
+  html[data-theme="dark"] .btn-outline-secondary:hover {
+    background: #1b2640;
+    border-color: #456498;
+  }
+  
+  /* Alerts */
+  html[data-theme="dark"] .alert {
+    border-color: #2a3a5d;
+  }
+  html[data-theme="dark"] .alert-info {
+    background: #0d223f;
+    color: #90c2ff;
+  }
+  
+  /* Quick-nav active state */
+  html[data-theme="dark"] .btn-group .btn.active {
+    color: #0b1220;
+  }
+  
+  /* Surface helper */
+  html[data-theme="dark"] .bg-surface { background: var(--ods-surface) !important; }
+  

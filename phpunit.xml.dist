@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/10.5/phpunit.xsd"
+    colors="true"
+    bootstrap="tests/bootstrap.php"
+>
+  <testsuites>
+    <testsuite name="Origin Driving School Test Suite">
+      <directory>tests</directory>
+    </testsuite>
+  </testsuites>
+
+  <source>
+    <include>
+      <directory suffix=".php">classes</directory>
+      <directory suffix=".php">includes</directory>
+    </include>
+    <exclude>
+      <directory>vendor</directory>
+      <directory>public</directory>
+      <directory>uploads</directory>
+      <directory>logs</directory>
+    </exclude>
+  </source>
+
+  <php>
+    <ini name="error_reporting" value="-1"/>
+    <env name="ODS_ENV" value="testing"/>
+  </php>
+</phpunit>
